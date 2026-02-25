@@ -1,6 +1,7 @@
 import Hero from '@/app/component/hero';
 import FeaturedPets from './component/FeaturedPets';
 import Footer from './component/Footer';
+import Link from 'next/link';
 
 const page = () => {
   return (
@@ -177,18 +178,18 @@ const page = () => {
             Start your adoption journey today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
+            <Link
               href="/pets"
               className="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-300 transition-all duration-300 transform hover:scale-105 shadow-lg"
             >
               Browse Available Pets
-            </a>
-            <a
+            </Link>
+            <Link
               href="/about"
               className="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300"
             >
               Learn More About Us
-            </a>
+            </Link>
           </div>
         </div>
       </section>

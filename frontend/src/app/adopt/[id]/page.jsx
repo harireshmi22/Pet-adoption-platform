@@ -256,8 +256,8 @@ const AdoptPage = () => {
                         {steps.map((step, index) => (
                             <div key={step.number} className="flex items-center">
                                 <div className={`w-10 h-10 rounded-full flex items-center justify-center text-sm font-semibold ${currentStep >= step.number
-                                        ? 'bg-blue-600 text-white'
-                                        : 'bg-gray-200 text-gray-600'
+                                    ? 'bg-blue-600 text-white'
+                                    : 'bg-gray-200 text-gray-600'
                                     }`}>
                                     {step.number}
                                 </div>
@@ -286,12 +286,13 @@ const AdoptPage = () => {
                                 alt={`${pet.name} - ${pet.breed}`}
                                 className="w-full h-48 object-cover rounded-lg mb-4"
                             />
-                            <div className="space-y-2 text-sm">
-                                <p><span className="font-semibold">Breed:</span> {pet.breed}</p>
-                                <p><span className="font-semibold">Age:</span> {pet.age}</p>
-                                <p><span className="font-semibold">Gender:</span> {pet.gender}</p>
-                                <p><span className="font-semibold">Size:</span> {pet.size}</p>
-                                <p><span className="font-semibold">Location:</span> {pet.location}</p>
+                            <div className="space-y-2 text-sm border  p-2">
+                                <p className='font-semibold text-black'><span className="font-semibold text-gray-700">Breed:</span> {pet.breed}</p>
+                                <p className="font-semibold text-black"><span className="font-semibold text-gray-700">Age:</span> {pet.age}</p>
+                                <p className="font-semibold text-black"><span className="font-semibold text-gray-700">Gender:</span> {pet.gender}</p>
+                                <p className="font-semibold text-black"><span className="font-semibold text-gray-700">Size:</span> {pet.size}</p>
+                                <p className="font-semibold text-black"><span className="font-semibold text-gray-700">Color:</span> {pet.color}</p>
+                                <p className="font-semibold text-black"><span className="font-semibold text-gray-700">Location:</span> {pet.location}</p>
                                 <p className="text-lg font-bold text-blue-600">Adoption Fee: ${pet.adoptionFee}</p>
                             </div>
                             <div className="mt-4 p-3 bg-blue-50 rounded-lg">
@@ -320,7 +321,7 @@ const AdoptPage = () => {
                                                 value={formData.firstName}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div>
@@ -331,7 +332,7 @@ const AdoptPage = () => {
                                                 value={formData.lastName}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div>
@@ -342,7 +343,7 @@ const AdoptPage = () => {
                                                 value={formData.email}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div>
@@ -353,7 +354,7 @@ const AdoptPage = () => {
                                                 value={formData.phone}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div className="md:col-span-2">
@@ -364,7 +365,7 @@ const AdoptPage = () => {
                                                 value={formData.address}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div>
@@ -375,7 +376,7 @@ const AdoptPage = () => {
                                                 value={formData.city}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div>
@@ -386,7 +387,7 @@ const AdoptPage = () => {
                                                 value={formData.state}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                         <div>
@@ -397,7 +398,7 @@ const AdoptPage = () => {
                                                 value={formData.zipCode}
                                                 onChange={handleInputChange}
                                                 required
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                                className="w-full px-3 py-2 text-gray-800 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             />
                                         </div>
                                     </div>
@@ -708,8 +709,8 @@ const AdoptPage = () => {
                                     onClick={handlePrevious}
                                     disabled={currentStep === 1}
                                     className={`px-6 py-2 rounded-lg font-semibold ${currentStep === 1
-                                            ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
-                                            : 'bg-gray-600 text-white hover:bg-gray-700'
+                                        ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
+                                        : 'bg-gray-600 text-white hover:bg-gray-700'
                                         }`}
                                 >
                                     Previous
@@ -727,8 +728,8 @@ const AdoptPage = () => {
                                         type="submit"
                                         disabled={!formData.agreeToTerms || !formData.agreeToHomeVisit}
                                         className={`px-6 py-2 rounded-lg font-semibold ${!formData.agreeToTerms || !formData.agreeToHomeVisit
-                                                ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
-                                                : 'bg-green-600 text-white hover:bg-green-700'
+                                            ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
+                                            : 'bg-green-600 text-white hover:bg-green-700'
                                             }`}
                                     >
                                         Submit Application

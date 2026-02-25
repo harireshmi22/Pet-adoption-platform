@@ -81,6 +81,10 @@ app.use('*', (req, res) => {
     });
 });
 
+app.get('/', (req, res) => {
+    res.send('Welcome to the Pet Adoption API!');
+});
+
 // Global error handler
 app.use(errorHandler);
 

@@ -1,15 +1,15 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import apiService from '../../services/api';
 
 /**
- * RegisterPage Component - Handles user registration functionality
+ * RegisterContent Component - Handles user registration functionality
  * @returns {JSX.Element} Registration form component
  */
-const RegisterPage = () => {
+function RegisterContent() {
     /**
      * State Management:
      * - formData: Stores all form field values
@@ -499,6 +499,14 @@ const RegisterPage = () => {
                 </div>
             </div>
         </div>
+    );
+};
+
+const RegisterPage = () => {
+    return (
+        <Suspense fallback={<div>Loading...</div>}>
+            <RegisterContent />
+        </Suspense>
     );
 };
 
